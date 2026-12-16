@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
-    "data_pesquisada": "15/12/2026",
-    "data_geracao": "15/12/2026 05:13:31",
+    "data_pesquisada": "16/12/2026",
+    "data_geracao": "16/12/2026 00:44:45",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 5,
-    "total_noticias": 1,
+    "total_analisadas": 0,
+    "total_noticias": 0,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -44,20 +44,5 @@
             "inteligência artificial"
         ]
     },
-    "noticias": [
-        {
-            "data": "15/12/2026",
-            "hora": "00:09",
-            "tema": "Desastres e Operacoes",
-            "palavras_encontradas": "alagamento",
-            "titulo": "Chuva forte atinge São Paulo e deixa cidade em atenção; veja imagens",
-            "descricao": "Capital entrou em estado de atenção para alagamentos em todas as regiões e nas marginais Tietê e Pinheiros; previsão indica novas pancadas nesta terça-feira (15)",
-            "categoria": "São Paulo",
-            "autor": "Thomaz Coelho",
-            "publicado": "15/12/2026 00:09",
-            "atualizado": "15/12/2026 00:09",
-            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuva-sp.png?w=1200&h=1200&crop=1",
-            "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-forte-atinge-sao-paulo-e-deixa-cidade-em-atencao-veja-imagens/"
-        }
-    ]
+    "noticias": []
 }
