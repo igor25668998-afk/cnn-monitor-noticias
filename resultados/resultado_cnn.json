@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "20/12/2026",
-    "data_geracao": "20/12/2026 16:41:11",
+    "data_geracao": "20/12/2026 19:56:03",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 62,
-    "total_noticias": 26,
+    "total_analisadas": 61,
+    "total_noticias": 25,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -45,20 +45,6 @@
         ]
     },
     "noticias": [
-        {
-            "data": "20/12/2026",
-            "hora": "16:21",
-            "tema": "Desastres e Operacoes",
-            "palavras_encontradas": "alagamento",
-            "titulo": "Chuvas no RJ: adolescente morre ao ser atingido por raio em Nova Iguaçu, na Baixada Fluminense",
-            "descricao": "Outras duas pessoas ficaram feridas em um campo de futebol; bairros da capital e de outras cidades continuam sem luz por conta das tempestades",
-            "categoria": "Rio de Janeiro",
-            "autor": "Nao informado",
-            "publicado": "20/12/2026 16:21",
-            "atualizado": "20/12/2026 16:21",
-            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/raio-praia-mar-relampago.jpg?w=1200&h=1200&crop=1",
-            "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/chuvas-no-rj-adolescente-morre-ao-ser-atingido-por-raio-em-nova-iguacu-na-baixada-fluminense/"
-        },
         {
             "data": "20/12/2026",
             "hora": "15:33",
@@ -139,7 +125,7 @@
             "categoria": "Rio de Janeiro",
             "autor": "Camille Barbosa",
             "publicado": "20/12/2026 14:25",
-            "atualizado": "20/12/2026 14:25",
+            "atualizado": "20/12/2026 17:46",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2024/02/dhhomicidios.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pm-de-sao-paulo-mata-esposa-a-tiros-na-baixada-fluminense/"
         },
@@ -181,7 +167,7 @@
             "categoria": "Internacional",
             "autor": "Yasmin Caetano",
             "publicado": "20/12/2026 12:03",
-            "atualizado": "20/12/2026 12:59",
+            "atualizado": "20/12/2026 19:53",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/06/1_12e5a8.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/internacional/panama-granada-e-venezuela-como-foram-as-ultimas-intervencoes-militares-dos-eua-na-america-latina/"
         },
@@ -307,7 +293,7 @@
             "categoria": "Infra",
             "autor": "Rafael Villarroel",
             "publicado": "20/12/2026 10:24",
-            "atualizado": "20/12/2026 10:24",
+            "atualizado": "20/12/2026 16:46",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/AEROMOVEL-GRU.png?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/infra/apos-amplicao-de-horario-aeromovel-de-guarulhos-preve-receber-alta-demanda-no-fim-de-ano/"
         },
