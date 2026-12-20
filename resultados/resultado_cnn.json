@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "20/12/2026",
-    "data_geracao": "20/12/2026 02:02:45",
+    "data_geracao": "20/12/2026 07:50:58",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 0,
-    "total_noticias": 0,
+    "total_analisadas": 7,
+    "total_noticias": 4,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -44,5 +44,62 @@
             "inteligência artificial"
         ]
     },
-    "noticias": []
+    "noticias": [
+        {
+            "data": "20/12/2026",
+            "hora": "05:00",
+            "tema": "Desastres e Operacoes",
+            "palavras_encontradas": "incêndio, explosão, acidente",
+            "titulo": "Fogos de artifício: as lesões mais comuns e os primeiros socorros",
+            "descricao": "Manuseio inadequado de explosivos pode provocar queimaduras de terceiro grau amputações e até mortes",
+            "categoria": "Saúde",
+            "autor": "Lauryn Amaral",
+            "publicado": "20/12/2026 05:00",
+            "atualizado": "18/12/2026 14:56",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/06/WhatsApp-Image-2022-06-19-at-13.08.02.jpeg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/saude/fogos-de-artificio-as-lesoes-mais-comuns-e-os-primeiros-socorros/"
+        },
+        {
+            "data": "20/12/2026",
+            "hora": "04:30",
+            "tema": "Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "fraude",
+            "titulo": "Uberização, pejotização, laqueadura e vasectomia: as pautas que o STF deixa para julgar em 2027",
+            "descricao": "Discussões sobre pejotização, critérios para a realização de laqueadura e vasectomia e emendas parlamentares estaduais também seguem sem definição no Supremo",
+            "categoria": "Política",
+            "autor": "Fernanda Fonseca",
+            "publicado": "20/12/2026 04:30",
+            "atualizado": "18/12/2026 21:49",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/fachada-stf-plenario-2.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/politica/uberizacao-pejotizacao-laqueadura-e-vasectomia-as-pautas-que-o-stf-deixa-para-julgar-em-2027/"
+        },
+        {
+            "data": "20/12/2026",
+            "hora": "04:10",
+            "tema": "Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "inteligência artificial",
+            "titulo": "Brasil supera EUA e China no uso frequente de IA no trabalho, aponta estudo",
+            "descricao": "Pesquisa internacional mostra que 48% dos trabalhadores brasileiros utilizam inteligência artificial frequentemente; avanço da tecnologia levanta discussões sobre responsabilidades jurídicas e proteção de dados nas empresas",
+            "categoria": "Inteligência Artificial",
+            "autor": "Vitória Gomez",
+            "publicado": "20/12/2026 04:10",
+            "atualizado": "18/12/2026 18:06",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/inteligencia-artificial.png?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/brasil-supera-eua-e-china-no-uso-frequente-de-ia-no-trabalho-aponta-estudo/"
+        },
+        {
+            "data": "20/12/2026",
+            "hora": "03:33",
+            "tema": "Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "inteligência artificial",
+            "titulo": "Colecionar ímãs de geladeira pode funcionar como um álbum de memórias; diz estudo",
+            "descricao": "Itens expostos na porta do eletrodoméstico estimulam conversas entre familiares e visitantes sobre momentos marcantes",
+            "categoria": "Curiosidades",
+            "autor": "Da Itatiaia, parceira da CNN Brasil",
+            "publicado": "20/12/2026 03:33",
+            "atualizado": "18/12/2026 16:39",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/http___cdn.cnn_.com_cnnnext_dam_assets_210831092520-13-wildlife-photographer-of-the-year-2021-e1630464810604.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/curiosidades/colecionar-imas-de-geladeira-pode-funcionar-como-um-album-de-memorias-diz-estudo/"
+        }
+    ]
 }
