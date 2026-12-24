@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "23/12/2026",
-    "data_geracao": "23/12/2026 19:58:36",
+    "data_geracao": "24/12/2026 00:01:00",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 176,
-    "total_noticias": 79,
+    "total_analisadas": 194,
+    "total_noticias": 82,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -45,6 +45,48 @@
         ]
     },
     "noticias": [
+        {
+            "data": "23/12/2026",
+            "hora": "22:27",
+            "tema": "Seguranca, Desastres e Operacoes",
+            "palavras_encontradas": "polícia, criminosos, incêndio",
+            "titulo": "Ministério da Saúde envia alerta sobre queimadas pelo WhatsApp no PA",
+            "descricao": "Cerca de 500 mil pessoas na região Norte receberam orientações sobre os riscos da fumaça e medidas para evitar problemas de saúde. No Pará, a ação contempla municípios do Baixo Amazonas, Tapajós e Xingu",
+            "categoria": "Pará",
+            "autor": "Tayana Narcisa",
+            "publicado": "23/12/2026 22:27",
+            "atualizado": "23/12/2026 22:27",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/brigadista-queimadas-para-e1797416290984.jpeg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/norte/pa/ministerio-da-saude-envia-alerta-sobre-queimadas-pelo-whatsapp-no-pa/"
+        },
+        {
+            "data": "23/12/2026",
+            "hora": "21:40",
+            "tema": "Logistica, Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "trânsito, fraude",
+            "titulo": "PGR é contra transferência de R$ 2,2 bi bloqueados em nome do pai de Vorcaro",
+            "descricao": "Recurso é disputado pelo BRB e pela empresa liquidante do Banco Master; Paulo Gonet defende que recursos permaneçam bloqueados até eventual condenação definitiva",
+            "categoria": "Política",
+            "autor": "Fernanda Fonseca",
+            "publicado": "23/12/2026 21:40",
+            "atualizado": "23/12/2026 23:35",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/07/pgr-paulo-gonet-stf.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/politica/pgr-e-contra-transferencia-de-r-22-bi-bloqueados-em-nome-do-pai-de-vorcaro/"
+        },
+        {
+            "data": "23/12/2026",
+            "hora": "21:30",
+            "tema": "Seguranca",
+            "palavras_encontradas": "polícia, roubo, assalto",
+            "titulo": "PM de folga reage a assalto no Morumbi, leva tiro de fuzil e morre; veja vídeo",
+            "descricao": "Agente foi acionado após uma denúncia de que algo estaria acontecendo em uma residência.; ao chegar ao endereço com outro policial, quatro homens armados teriam saído do imóvel e atirado contra ele",
+            "categoria": "São Paulo",
+            "autor": "Thomaz Coelho, Gulherme Rajão",
+            "publicado": "23/12/2026 21:30",
+            "atualizado": "23/12/2026 21:30",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/morre-policial.png?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/pm-de-folga-reage-a-assalto-no-morumbi-leva-tiro-de-fuzil-e-morre-veja-video/"
+        },
         {
             "data": "23/12/2026",
             "hora": "19:25",
@@ -148,12 +190,12 @@
             "hora": "17:54",
             "tema": "Logistica",
             "palavras_encontradas": "aeroporto",
-            "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história",
+            "titulo": "Prefeitura do Rio aciona protocolo crítico de calor extremo pela primeira vez na história; estado emite alerta",
             "descricao": "Cidade do Rio de Janeiro atingiu o nível de Calor 5 às 17h35 desta quarta-feira (23); procedimento do Centro de Operações Rio foi criado em 2024",
             "categoria": "Rio de Janeiro",
             "autor": "Thomaz Coelho, Rafael Saldanha, Rodrigo Monteiro",
             "publicado": "23/12/2026 17:54",
-            "atualizado": "23/12/2026 18:07",
+            "atualizado": "23/12/2026 21:57",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/WhatsApp-Image-2026-12-22-at-15.16.02.jpeg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/prefeitura-do-rio-aciona-protocolo-critico-de-calor-extremo-pela-primeira-vez-na-historia/"
         },
@@ -293,7 +335,7 @@
             "categoria": "Paraná",
             "autor": "Rafael Saldanha",
             "publicado": "23/12/2026 16:43",
-            "atualizado": "23/12/2026 16:43",
+            "atualizado": "23/12/2026 21:25",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/05/paulo_guedes-15.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sul/pr/paulo-guedes-cometeu-crime-contra-o-sistema-financeiro-nacional-diz-pf-entenda-investigacao/"
         },
@@ -317,11 +359,11 @@
             "tema": "Logistica",
             "palavras_encontradas": "aeroporto",
             "titulo": "Lula confirma dez nomes para compor Esplanada dos Ministérios no próximo ano; lista inclui Gleisi, Boulos e Camilo",
-            "descricao": "Além de Rui Costa, que já havia sido anunciado, presidente divulgou a escolha de outros nove integrantes do PT para a equipe ministerial",
+            "descricao": "Além de Rui Costa, que já havia sido anunciado, presidente divulgou a escolha de outros nove integrantes para a equipe ministerial",
             "categoria": "Política",
             "autor": "Nao informado",
             "publicado": "23/12/2026 16:29",
-            "atualizado": "23/12/2026 17:43",
+            "atualizado": "23/12/2026 21:11",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/55657060036_56e92421c3_k-e1794875567846.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/politica/lula-confirma-dez-nomes-para-compor-esplanada-dos-ministerios-no-proximo-ano-lista-inclui-gleisi-boulos-e-camilo/"
         },
@@ -433,7 +475,7 @@
             "categoria": "Internacional",
             "autor": "Américo Martins",
             "publicado": "23/12/2026 14:45",
-            "atualizado": "23/12/2026 14:45",
+            "atualizado": "23/12/2026 20:51",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/raf05312-1-e1798039541991.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/blogs/americo-martins/internacional/no-lula-4-brasil-vai-buscar-integracao-possivel-numa-america-latina-desalinhada/"
         },
@@ -573,7 +615,7 @@
             "categoria": "Internacional",
             "autor": "Daniela Desantis",
             "publicado": "23/12/2026 12:52",
-            "atualizado": "23/12/2026 12:52",
+            "atualizado": "23/12/2026 22:21",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/chuvas-tempestades-el-nino-paraguai-e1798041142272.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/internacional/paraguai-decreta-estado-de-catastrofe-climatica-e-mobiliza-soldados-apos-tempestades-mortais/"
         },
