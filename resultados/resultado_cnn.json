@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "27/12/2026",
-    "data_geracao": "27/12/2026 16:20:37",
+    "data_geracao": "27/12/2026 19:58:33",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 67,
-    "total_noticias": 32,
+    "total_analisadas": 79,
+    "total_noticias": 37,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -47,6 +47,76 @@
     "noticias": [
         {
             "data": "27/12/2026",
+            "hora": "18:56",
+            "tema": "Seguranca, Desastres e Operacoes",
+            "palavras_encontradas": "polícia, incêndio",
+            "titulo": "Plataforma do terminal São Matheus segue interditada após incêndio causado por queda de balão; veja vídeo",
+            "descricao": "Segundo informações do Corpo de Bombeiros, a ocorrência teve início às 7h36 da manhã e não há registros de vítimas; uma das plataformas foi liberada por volta das 14h20 deste domingo",
+            "categoria": "São Paulo",
+            "autor": "Luiza Zequim",
+            "publicado": "27/12/2026 18:56",
+            "atualizado": "27/12/2026 18:56",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/incendio-sao-matheus.png?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/plataforma-do-terminal-sao-matheus-segue-interditada-apos-incendio-causado-por-queda-de-balao-veja-video/"
+        },
+        {
+            "data": "27/12/2026",
+            "hora": "17:52",
+            "tema": "Desastres e Operacoes",
+            "palavras_encontradas": "alagamento",
+            "titulo": "Tempestades colocam sob alerta estados do Sul na última semana do ano",
+            "descricao": "Inmet prevê chuva de até 50 mm por dia, ventos de 60 km/h e possibilidade de granizo até terça-feira (29); alertas abrangem áreas do Paraná, Santa Catarina e Rio Grande do Sul, além de regiões de Mato Grosso do Sul e São Paulo",
+            "categoria": "Sul",
+            "autor": "Felipe Souza",
+            "publicado": "27/12/2026 17:52",
+            "atualizado": "27/12/2026 18:04",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/TEMPESTADES-SUL.png?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sul/tempestades-colocam-sob-alerta-estados-do-sul-na-ultima-semana-do-ano/"
+        },
+        {
+            "data": "27/12/2026",
+            "hora": "17:46",
+            "tema": "Desastres e Operacoes",
+            "palavras_encontradas": "explosão",
+            "titulo": "Eleições presidenciais: Radomir Saicic deve vencer disputa na Sérvia, aponta pesquisa",
+            "descricao": "Professor de química obteve 83,7% dos votos em pleito boicotado pela oposição e marcado por explosão em fábrica",
+            "categoria": "Internacional",
+            "autor": "Nao informado",
+            "publicado": "27/12/2026 17:46",
+            "atualizado": "27/12/2026 17:46",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/rodimir-saicic.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/internacional/eleicoes-presidenciais-radomir-saicic-deve-vencer-disputa-na-servia-aponta-pesquisa/"
+        },
+        {
+            "data": "27/12/2026",
+            "hora": "17:36",
+            "tema": "Logistica",
+            "palavras_encontradas": "bloqueio",
+            "titulo": "Acadêmicos se opõem a intervenção dos EUA em Cuba e pedem fim do bloqueio",
+            "descricao": "Declaração assinada por pesquisadores de diversos países cobra solução diplomática e pede ao Congresso dos EUA que rejeite uma guerra contra a ilha",
+            "categoria": "Internacional",
+            "autor": "Nao informado",
+            "publicado": "27/12/2026 17:36",
+            "atualizado": "27/12/2026 17:36",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2022/07/GettyImages-1264885063.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/internacional/academicos-se-opoem-a-intervencao-dos-eua-em-cuba-e-pedem-fim-do-bloqueio/"
+        },
+        {
+            "data": "27/12/2026",
+            "hora": "17:23",
+            "tema": "Seguranca, Logistica",
+            "palavras_encontradas": "polícia, aeroporto",
+            "titulo": "Israel realiza novos ataques no Líbano um dia após matar comandante do Hezbollah",
+            "descricao": "Militares afirmaram que a operação buscou impedir a reconstrução da capacidade de produção de mísseis pelo Hezbollah",
+            "categoria": "Internacional",
+            "autor": "Da CNN",
+            "publicado": "27/12/2026 17:23",
+            "atualizado": "27/12/2026 19:04",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/ataques-aereos-israelenses-no-Libano.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/internacional/israel-realiza-novos-ataques-no-libano-um-dia-apos-matar-comandante-do-hezbollah/"
+        },
+        {
+            "data": "27/12/2026",
             "hora": "15:40",
             "tema": "Tecnologia e Seguranca Digital",
             "palavras_encontradas": "inteligência artificial",
@@ -69,7 +139,7 @@
             "categoria": "Rio de Janeiro",
             "autor": "Rafael Saldanha",
             "publicado": "27/12/2026 15:22",
-            "atualizado": "27/12/2026 15:22",
+            "atualizado": "27/12/2026 15:23",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/image-3-3.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/video-camera-flagra-homem-ateando-fogo-em-loja-na-zona-norte-do-rio-dois-bombeiros-morreram/"
         },
@@ -167,7 +237,7 @@
             "categoria": "Rio de Janeiro",
             "autor": "Rafael Saldanha",
             "publicado": "27/12/2026 12:49",
-            "atualizado": "27/12/2026 15:05",
+            "atualizado": "27/12/2026 19:43",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/loja-meier-fogo.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/bombeiro-morre-em-combate-a-incendio-em-loja-na-zona-norte-do-rio-de-janeiro/"
         },
@@ -251,7 +321,7 @@
             "categoria": "Santa Catarina",
             "autor": "Giuliana Zanin",
             "publicado": "27/12/2026 10:57",
-            "atualizado": "27/12/2026 10:57",
+            "atualizado": "27/12/2026 16:10",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Trabalho-de-rescaldo-feito-nesse-momento-pelas-equipes.png?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/policia-identifica-todos-os-idosos-mortos-apos-casa-de-repouso-pegar-fogo-em-sc/"
         },
@@ -489,7 +559,7 @@
             "categoria": "Internacional",
             "autor": "Da CNN",
             "publicado": "27/12/2026 01:29",
-            "atualizado": "27/12/2026 01:29",
+            "atualizado": "27/12/2026 19:04",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2023/10/GettyImages-1653618735.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/internacional/forcas-de-defesa-de-israel-matam-chefe-do-hezbollah-no-libano/"
         }
