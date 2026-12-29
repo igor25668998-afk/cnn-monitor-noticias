@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "29/12/2026",
-    "data_geracao": "29/12/2026 00:18:17",
+    "data_geracao": "29/12/2026 08:13:03",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 0,
-    "total_noticias": 0,
+    "total_analisadas": 16,
+    "total_noticias": 4,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -44,5 +44,62 @@
             "inteligência artificial"
         ]
     },
-    "noticias": []
+    "noticias": [
+        {
+            "data": "29/12/2026",
+            "hora": "06:00",
+            "tema": "Logistica, Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "rodovia, inteligência artificial",
+            "titulo": "Israelense de cibersegurança negocia compra de mineradora com terras raras em MG",
+            "descricao": "Operação prevê a criação de uma companhia de minerais críticos listada na Nasdaq, com projeto em Uberaba liderado pelo ex-CEO da Serra Verde",
+            "categoria": "Infra",
+            "autor": "Gabriel Garcia",
+            "publicado": "29/12/2026 06:00",
+            "atualizado": "28/12/2026 15:20",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportBusinessNews/tagreuters.com2026binary_LYNXMPEM3D15F-BASEIMAGE.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/infra/israelense-de-ciberseguranca-negocia-compra-de-mineradora-com-terras-raras-em-mg/"
+        },
+        {
+            "data": "29/12/2026",
+            "hora": "05:00",
+            "tema": "Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "inteligência artificial",
+            "titulo": "Vai para o litoral nas férias? Veja a importância de checar a balneabilidade das praias",
+            "descricao": "Contato com água contaminada pode provocar problemas gastrointestinais e infecções; chuvas intensas e despejo de esgoto estão entre os fatores que comprometem a qualidade do mar",
+            "categoria": "Saúde",
+            "autor": "Vítor Nhoatto",
+            "publicado": "29/12/2026 05:00",
+            "atualizado": "25/12/2026 13:50",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/02/WhatsApp-Image-2026-02-21-at-13.06.29.jpeg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/saude/vai-para-o-litoral-nas-ferias-veja-a-importancia-de-checar-a-balneabilidade-das-praias/"
+        },
+        {
+            "data": "29/12/2026",
+            "hora": "03:37",
+            "tema": "Seguranca",
+            "palavras_encontradas": "polícia, violência, criminosos",
+            "titulo": "Novo 'simulador de disparos' deve reforçar perícia no Paraná; equipamento ajuda a identificar arma usada em crimes",
+            "descricao": "Tanque balístico consegue identificar arma para investigação de disparos criminosos; cidade também terá exames para combater a violência sexual e identificar autores",
+            "categoria": "Paraná",
+            "autor": "Ana Clara Machado, Vítor Nhoatto, Thiago Félix",
+            "publicado": "29/12/2026 03:37",
+            "atualizado": "28/12/2026 23:58",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Design-sem-nome-14.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sul/pr/novo-simulador-de-disparos-deve-reforcar-pericia-no-parana-equipamento-ajuda-a-identificar-arma-usada-em-crimes/"
+        },
+        {
+            "data": "29/12/2026",
+            "hora": "03:10",
+            "tema": "Tecnologia e Seguranca Digital",
+            "palavras_encontradas": "inteligência artificial",
+            "titulo": "Ataque dos EUA a Cuba divide América Latina, mas tem impacto econômico limitado",
+            "descricao": "Ofensiva militar expõe diferenças no alinhamento dos países da região com Washington; para os mercados, o maior risco é uma escalada das tensões geopolíticas",
+            "categoria": "Macroeconomia",
+            "autor": "Lucinda Pinto",
+            "publicado": "29/12/2026 03:10",
+            "atualizado": "28/12/2026 21:43",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEMBR1K8-BASEIMAGE.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/blogs/lucinda-pinto/economia/money/macroeconomia/ataque-dos-eua-a-cuba-divide-america-latina-mas-tem-impacto-economico-limitado/"
+        }
+    ]
 }
