@@ -1,10 +1,10 @@
 {
     "fonte": "CNN Brasil",
     "data_pesquisada": "31/12/2026",
-    "data_geracao": "31/12/2026 04:31:09",
+    "data_geracao": "31/12/2026 12:40:37",
     "fuso_horario": "UTC-03:00",
-    "total_analisadas": 12,
-    "total_noticias": 5,
+    "total_analisadas": 28,
+    "total_noticias": 11,
     "temas_monitorados": {
         "Seguranca": [
             "polícia",
@@ -45,6 +45,90 @@
         ]
     },
     "noticias": [
+        {
+            "data": "31/12/2026",
+            "hora": "08:30",
+            "tema": "Seguranca",
+            "palavras_encontradas": "polícia",
+            "titulo": "Polícia faz operação contra vereadores investigados por participação na morte de prefeito de Rio Bonito (RJ)",
+            "descricao": "Agentes cumprem mandados de busca e apreensão em endereços ligados a dois parlamentares, incluindo gabinetes na Câmara; investigação apura possível articulação política e financeira para o assassinato de Marcos Abrahão",
+            "categoria": "Rio de Janeiro",
+            "autor": "Camille Barbosa",
+            "publicado": "31/12/2026 08:30",
+            "atualizado": "31/12/2026 09:02",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/1-PREFEITO-RIO-BONITO.jpeg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/policia-faz-operacao-contra-vereadores-investigados-por-participacao-na-morte-de-prefeito-de-rio-bonito-rj/"
+        },
+        {
+            "data": "31/12/2026",
+            "hora": "07:48",
+            "tema": "Desastres e Operacoes, Logistica",
+            "palavras_encontradas": "alagamento, temporal, rodovia, aeroporto, bloqueio",
+            "titulo": "Veja momento em que palco da festa de Réveillon cai em Porto Alegre, no RS; festa foi cancelada",
+            "descricao": "Evento do Ano Novo no Parque Harmonia foi transferido para domingo (3) por falta de segurança após temporal danificar estrutura do palco",
+            "categoria": "Rio Grande do Sul",
+            "autor": "Luíse Homobono",
+            "publicado": "31/12/2026 07:48",
+            "atualizado": "31/12/2026 08:16",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/PALCO-RS.png?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/veja-momento-em-que-palco-da-festa-de-reveillon-cai-em-porto-alegre-no-rs-festa-foi-cancelada/"
+        },
+        {
+            "data": "31/12/2026",
+            "hora": "07:14",
+            "tema": "Logistica",
+            "palavras_encontradas": "bloqueio",
+            "titulo": "Irã diz estar pronto para voltar à guerra enquanto Trump avalia retomar ataques",
+            "descricao": "Declaração acontece após autoridades informarem que o presidente dos Estados Unidos, Donald Trump, estaria avaliando retomar ofensivas contra o país",
+            "categoria": "Internacional",
+            "autor": "Elwelly Elwely, Nayera Abdallah",
+            "publicado": "31/12/2026 07:14",
+            "atualizado": "31/12/2026 08:29",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2026binary_LYNXMPEM431FB-BASEIMAGE.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/internacional/ira-reage-trump-guerra/"
+        },
+        {
+            "data": "31/12/2026",
+            "hora": "06:00",
+            "tema": "Seguranca",
+            "palavras_encontradas": "polícia",
+            "titulo": "António Guterres deixa comando da ONU após dez anos no cargo",
+            "descricao": "Alta funcionária Catherine Pollard assume a chefia de forma interina por dois meses após impasse no Conselho de Segurança",
+            "categoria": "Internacional",
+            "autor": "Da Reuters",
+            "publicado": "31/12/2026 06:00",
+            "atualizado": "30/12/2026 13:41",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/04/2025-04-08T171654Z_1_LYNXNPEL370XU_RTROPTP_4_SOUTHSUDAN-SECURITY.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/internacional/antonio-guterres-encerra-mandato-de-secretario-geral-da-onu-apos-dez-anos-no-cargo/"
+        },
+        {
+            "data": "31/12/2026",
+            "hora": "05:00",
+            "tema": "Desastres e Operacoes",
+            "palavras_encontradas": "acidente",
+            "titulo": "Tecnologia para idosos, protocolos cardiovasculares e saúde da mulher: veja as leis que entram em vigor em 2027",
+            "descricao": "Novas regras também preveem ajuda de custo para pacientes em tratamento fora do município e monitoramento dos estoques de medicamentos no SUS, com mudanças previstas a partir de março",
+            "categoria": "Saúde",
+            "autor": "Giuliana Zanin",
+            "publicado": "31/12/2026 05:00",
+            "atualizado": "28/12/2026 23:24",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/saude-sus.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/saude/tecnologia-para-idosos-protocolos-cardiovasculares-e-saude-da-mulher-veja-as-leis-que-entram-em-vigor-em-2027/"
+        },
+        {
+            "data": "31/12/2026",
+            "hora": "05:00",
+            "tema": "Seguranca",
+            "palavras_encontradas": "roubo",
+            "titulo": "Franquia do seguro auto: o que muda na nova proposta e no meio do contrato",
+            "descricao": "Ajustar a franquia na renovação, por meio de uma nova proposta, é diferente de alterar o contrato em vigor. Veja o que as condições da LTI Seguros e o contrato da Loovi dizem sobre cada caminho e as três perguntas para confirmar opções, valor e data de efeito antes de aceitar a mudança",
+            "categoria": "Economia",
+            "autor": "Talitha Kumi",
+            "publicado": "31/12/2026 05:00",
+            "atualizado": "30/12/2026 13:28",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2036/12/admin-ajax-17.jpg?w=1200&h=1200&crop=1",
+            "link": "https://www.cnnbrasil.com.br/economia/franquia-do-seguro-auto-o-que-muda-na-nova-proposta-e-no-meio-do-contrato/"
+        },
         {
             "data": "31/12/2026",
             "hora": "04:00",
@@ -97,8 +181,8 @@
             "categoria": "Internacional",
             "autor": "Huseyin Hayatsever",
             "publicado": "31/12/2026 03:32",
-            "atualizado": "31/12/2026 03:32",
-            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2025/01/Bandeira-da-Turquia-e1792518302862.jpg?w=1200&h=1200&crop=1",
+            "atualizado": "31/12/2026 06:49",
+            "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Acidente-Turquia.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/internacional/acidente-de-onibus-deixa-mortos-e-feridos-na-turquia/"
         },
         {
@@ -111,7 +195,7 @@
             "categoria": "Internacional",
             "autor": "Kanishka Singh",
             "publicado": "31/12/2026 01:37",
-            "atualizado": "31/12/2026 01:37",
+            "atualizado": "31/12/2026 09:55",
             "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportWorldNews/tagreuters.com2025binary_LYNXNPEL9A084-BASEIMAGE.jpg?w=1200&h=1200&crop=1",
             "link": "https://www.cnnbrasil.com.br/internacional/embaixada-dos-eua-diz-que-americanos-em-cuba-devem-deixar-a-ilha/"
         }
